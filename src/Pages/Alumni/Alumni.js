@@ -107,15 +107,15 @@ const alumni = [
     id: 4,
     name: "Bayo Adeyemi",
     year: "2015",
-    profession: "Arts & Culture",
-    role: "Filmmaker & Director",
-    workplace: "Nollywood",
+    profession: "Education",
+    role: "Head teacher",
+    workplace: " GreenSprings International School",
     image:
-      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600",
+     Img3
   },
   {
     id: 5,
-    name: "Adaobi James",
+    name: "Olayinka Sabo",
     year: "2011",
     profession: "Law",
     role: "Corporate Lawyer",
