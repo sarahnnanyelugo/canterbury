@@ -91,7 +91,7 @@ export const History = () => {
             <div className="history-details">
               <div className="history-img2"></div>
               <hr />
-              <Accordion defaultActiveKey="0" flush>
+              {/* <Accordion defaultActiveKey="0" flush>
                 <Accordion.Item eventKey="0">
                   <Accordion.Header>
                     <h5>Evolution & Growth</h5>
@@ -124,7 +124,7 @@ export const History = () => {
                     </p>
                   </Accordion.Body>
                 </Accordion.Item>
-              </Accordion>
+              </Accordion> */}
               <hr />
             </div>
           </div>

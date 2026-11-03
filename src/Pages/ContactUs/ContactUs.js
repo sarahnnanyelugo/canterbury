@@ -49,19 +49,19 @@ export const ContactUs = () => {
                 <FaLocationDot className="icons" /> 5 Lapai Close, off Kemfat
                 Street Thomas Estate, Ajah, Lekki, Lagos.
               </li>
-              <li>
+              {/* <li>
                 {" "}
                 <IoMail className="icons" />
                 <a href="mailto:http://www.canterburyintschools.org/">
                   http://www.canterburyintschools.org/
                 </a>
-              </li>
+              </li> */}
               <li>
                 <FaPhoneAlt className="icons" />
                 <ol>
-                  <li> +234 818 868 9843 </li>
+                
                   <li>+234 809 999 7816 </li>
-                  <li>01 - 453 7303</li>
+                
                 </ol>
               </li>{" "}
             </ul>

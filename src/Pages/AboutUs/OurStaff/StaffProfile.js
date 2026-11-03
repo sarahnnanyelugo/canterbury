@@ -70,7 +70,7 @@ function StaffProfile() {
               </div>
               <h6>{item.name}</h6>
               <p>
-                <em>{item.portfolio}</em>
+                {/* <em>{item.portfolio}</em> */}
               </p>
               <ul className="list-unstyled list-inline staff-socials">
                

@@ -13,10 +13,10 @@ export const admission = [
     link: "/apply",
   },
   
-  {
-    label: "Important Dates",
-    link: "/important-dates",
-  },
+  // {
+  //   label: "Important Dates",
+  //   link: "/important-dates",
+  // },
 ];
 export const academics = [
   { label: "EYFS", link: "/eyfs" },
@@ -25,6 +25,6 @@ export const academics = [
 ];
 export const studentLife = [
   { label: "Boarding", link: "/boarding" },
-  { label: "Clubs", link: "/clubs" },
-  { label: "Events", link: "/events" },
+  // { label: "Clubs", link: "/clubs" },
+  // { label: "Events", link: "/events" },
 ];

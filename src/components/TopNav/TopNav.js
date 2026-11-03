@@ -35,7 +35,7 @@ const menuItems = [
       { label: "Welcome", link: "/welcome" },
       { label: "How to Apply", link: "/apply" },
     
-      { label: "Important Dates", link: "/important-dates" },
+      // { label: "Important Dates", link: "/important-dates" },
     ],
   },
   {
@@ -52,8 +52,8 @@ const menuItems = [
     label: "Student Life",
     link: "/student-life",
     submenu: [
-      { label: "Events", link: "/student-life/events" },
-      { label: "Clubss", link: "/student-life/clubs" },
+      // { label: "Events", link: "/student-life/events" },
+      // { label: "Clubss", link: "/student-life/clubs" },
       { label: "Boarding", link: "/boarding" },
     ],
   },
@@ -176,7 +176,7 @@ export const TopNav = ({ openNav }) => {
                 {" "}
                 <div className="other-links-item">
                   {" "}
-                  <Link to={"/inquire"}>
+                  <Link to={"/contact-us"}>
                     <span>
                       {" "}
                       <GoInfo />
@@ -184,7 +184,7 @@ export const TopNav = ({ openNav }) => {
                     Inquire
                   </Link>
                 </div>
-                <div className="other-links-item">
+                {/* <div className="other-links-item">
                   {" "}
                   <Link to={"/inquire"}>
                     <span>
@@ -192,7 +192,7 @@ export const TopNav = ({ openNav }) => {
                     </span>
                     Calendar
                   </Link>{" "}
-                </div>
+                </div> */}
                 <div className="other-links-item">
                   {" "}
                   <Link to={"/alumni"}>
@@ -215,7 +215,7 @@ export const TopNav = ({ openNav }) => {
                 {" "}
                 <div className="other-links-item">
                   {" "}
-                  <Link to={"/inquire"}>
+                  <Link to={"/contact-us"}>
                     <span>
                       {" "}
                       <BsPersonCheckFill />
@@ -224,7 +224,7 @@ export const TopNav = ({ openNav }) => {
                   </Link>
                 </div>
                 <div className="other-links-item">
-                  <Link to={"/inquire"}>
+                  <Link to={"/our-staff"}>
                     <span>
                       {" "}
                       <ImUserTie />
