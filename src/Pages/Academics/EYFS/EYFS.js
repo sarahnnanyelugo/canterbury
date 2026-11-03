@@ -82,8 +82,8 @@ export const EYFS = () => {
         <PageLogo />
         <div className="col-md-8 eyfs-body offset-md-2 d-md-flex mobile-pad">
           <div className="col-md-8">
-            <h2>ELEMENTARY SCHOOL</h2>
-            <h6>MESSAGE FROM THE ELEMENTARY PRINCIPAL</h6>
+            <h2>EARLY YEARS FOUNDATION SCHOOL</h2>
+            <h6>MESSAGE FROM THE EYFS HEAD TEACHER</h6>
             <h4>Welcome to Caterbury International</h4>
             <p>
               I am excited to begin the academic year as the EYFS
@@ -290,7 +290,7 @@ export const EYFS = () => {
                         of content topics
                       </li>
                     </ul>
-                c
+                
             </div>
             <div className="col-md-5">
               <img alt="" src={Happy} width="100%" className="adj" />
@@ -302,10 +302,10 @@ export const EYFS = () => {
         className="col-md-10 offset-md-1 d-md-flex mt-5"
         style={{ height: "fit-content" }}
       >
-        <div className="col-md-4 ">
+        {/* <div className="col-md-4 ">
           <h4>EYFS School Calendar</h4>
           <CalModal />
-        </div>
+        </div> */}
 
         {/* <div className="col-md-7 offset-md-1">
           {" "}

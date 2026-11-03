@@ -76,7 +76,7 @@ export const Primary = () => {
               <Desktop>
                 {" "}
                 <p>
-                  Where Young Minds Blossom and Lifelong L
+                  Where Young Minds Blossom and Lifelong 
                   <span style={{ color: "#fff" }}>earning Begins</span>
                 </p>
               </Desktop>

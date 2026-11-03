@@ -232,7 +232,7 @@ export const TopNav = ({ openNav }) => {
                     Directory
                   </Link>
                 </div>
-                <div className="other-links-item">
+                {/* <div className="other-links-item">
                   {" "}
                   <Link to={"gallery"}>
                     <span>
@@ -241,7 +241,7 @@ export const TopNav = ({ openNav }) => {
                     </span>
                     Photo Gallery
                   </Link>{" "}
-                </div>
+                </div> */}
               </div>
             </div>
           </ul>
