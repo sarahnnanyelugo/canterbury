@@ -34,7 +34,7 @@ export const History = () => {
             <h2>Nurturing Young Minds for More Than a Decade</h2>
             <p className="first-para">
               From the initial group of 18 students who began their journey in
-              1915 to the vibrant community of 325 students today—and more than
+              6th January 2003, to the vibrant community of 325 students today—and more than
               5,000 alumni who have ventured to renowned colleges and
               universities both here and abroad—the students who thrive at
               Canterbury are those who embody the School's founding values of
@@ -149,7 +149,7 @@ export const History = () => {
             <p>
               Canterbury has remained deeply anchored in the same academic
               vision, progressive spirit, and values-centered approach that
-              guided its founding more than 100 years ago. These principles
+              guided its founding more than 20 years ago. These principles
               continue to differentiate us in today's boarding school market and
               underscore our unique ability to develop tomorrow's intellectual
               and ethical leaders.{" "}

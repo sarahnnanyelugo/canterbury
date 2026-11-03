@@ -27,40 +27,7 @@ export const OurFacilities = () => {
   const scrollContainerRef = useRef(null);
   const [modalShow, setModalShow] = useState(false);
   const [modalContent, setModalContent] = useState({ images: [] });
-  // useEffect(() => {
-  //   const section = sectionRef.current;
-  //   const container = scrollContainerRef.current;
-  //   const scrollSpeedFactor = 2; // Speed multiplier
-  //   const totalScrollWidth = container.scrollWidth - window.innerWidth;
-  //   const sectionHeight =
-  //     totalScrollWidth / scrollSpeedFactor + window.innerHeight; // Adjusted height
-
-  //   section.style.height = `${sectionHeight}px`;
-  //   document.body.style.overflowX = "hidden"; // Hide horizontal scrollbar
-
-  //   const handleScroll = () => {
-  //     const sectionTop = section.getBoundingClientRect().top;
-
-  //     if (
-  //       sectionTop <= 0 &&
-  //       Math.abs(sectionTop) * scrollSpeedFactor <= totalScrollWidth
-  //     ) {
-  //       container.style.transform = `translateX(-${
-  //         Math.abs(sectionTop) * scrollSpeedFactor
-  //       }px)`;
-  //     } else if (Math.abs(sectionTop) * scrollSpeedFactor > totalScrollWidth) {
-  //       container.style.transform = `translateX(-${totalScrollWidth}px)`;
-  //     } else {
-  //       container.style.transform = `translateX(0px)`;
-  //     }
-  //   };
-
-  //   window.addEventListener("scroll", handleScroll);
-
-  //   return () => {
-  //     window.removeEventListener("scroll", handleScroll);
-  //   };
-  // }, []);
+  
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -135,9 +102,9 @@ export const OurFacilities = () => {
 
     {
       imgSrc: Computer,
-      heading: "ICT",
+      heading: "Well Equipped Classrooms",
       paragraph:
-        "Step into the future in our computer room, where technology meets creativity. With top-notch equipment and endless learning possibilities, it's the ultimate place to sharpen your digital skills and innovate.",
+        "Step into the future in our state-of-the -art classrooms, where technology meets learning. With top-notch equipment and endless learning possibilities, it's the ultimate place to sharpen your digital skills and innovate.",
       images: [Computer, Computer2],
     },
     {

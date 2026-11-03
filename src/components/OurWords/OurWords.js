@@ -4,33 +4,33 @@ export const OurWords = () => {
   const count = 6; // Define count to prevent errors
   const modelData = [
     {
-      modelName: "Leadership",
+      modelName: "Commitment",
       description:
-        "Our goal is to reach out to all students and help them discover and develop their emerging leadership skills.",
+        "At Canterbury, We believe that success is born out of unwavering dedication and commitment.",
     },
     {
-      modelName: "Academic Rigor",
-      description: "Demanding academic subjects are the heart of our program.",
+      modelName: "Intergrity",
+      description: "At Canterbury International Secondary School, integrity is the foundation of everything we do.",
     },
     {
-      modelName: "Respect for All",
+      modelName: "Excellence",
       description:
-        "We foster an environment where students learn the valuable social skills of cooperation and mutual respect.",
+        "Excellence is not an act but a habit at Canterbury International Secondary School. ",
     },
     {
-      modelName: "Individual Potential",
+      modelName: "Impact",
       description:
-        "Our extremely devoted educators are able to see the individual potential of each child and guide hem to full bloom.",
+        "Education at Canterbury is not just about knowledge—it's about transformation",
     },
     {
-      modelName: "Honesty Always",
+      modelName: "Teamwork",
       description:
-        "Each child who enrolls at Canterbury must sign, and live by, the Canterbury Honor Code.",
+        "At Canterbury, we achieve more when we work together.",
     },
     {
-      modelName: "Character Matters",
+      modelName: "Excellence",
       description:
-        "We believe that each student's moral and ethical strengths lie in their intentions and actions.",
+        "Excellence is not an act but a habit at Canterbury International Secondary School. ",
     },
   ];
   // console.log(modelData);

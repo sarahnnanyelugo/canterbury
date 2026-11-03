@@ -86,9 +86,9 @@ export const EYFS = () => {
             <h6>MESSAGE FROM THE ELEMENTARY PRINCIPAL</h6>
             <h4>Welcome to Caterbury International</h4>
             <p>
-              I am excited to begin the 2024-25 academic year as the Elementary
-              Principal, serving Legacy families for 14 years alongside the most
-              talented staff in South Carolina.
+              I am excited to begin the academic year as the EYFS
+              Head Teacher, serving Legacy families for 14 years alongside the most
+              talented staff in Lagos State, Nigeria.
             </p>
             <p>
               Our school family values academic rigor, safety, building strong
@@ -103,8 +103,8 @@ export const EYFS = () => {
               encouraging our scholars to explore talents they may not have
               known they had! Finally, we believe that elementary-aged children
               need to move! We understand what research says about learning and
-              physical activity, which is why we are the only elementary school
-              in South Carolina to offer physical education for every scholar,
+              physical activity, which is why we are the Numnber 1 EYFS
+              in  Lagos State, Nigeria that offers physical education for every scholar,
               every day.
             </p>
             <p>
@@ -137,7 +137,7 @@ export const EYFS = () => {
             </p>
             <p>With Caterbury International !</p>
             <br />
-            <p>Mrs. Schrimmer</p>
+            {/* <p>Mrs. Schrimmer</p> */}
           </div>
           <div className="col-md-3 offset-md-1">
             <div className="declare">
@@ -175,7 +175,7 @@ export const EYFS = () => {
             </p>
             <p>
               Our school has clearly defined learning objectives following the
-              South Carolina State Standards for College and Career Readiness.
+               Lagos State Standards for College and Career Readiness.
             </p>
           </div>
         </div>
@@ -229,12 +229,9 @@ export const EYFS = () => {
               style={{ marginTop: "100px", paddingRight: "30px" }}
             >
               {" "}
-              <Accordion defaultActiveKey="0" flush>
-                <Accordion.Item eventKey="0">
-                  <Accordion.Header>
+            
                     <h5>Curriculum</h5>
-                  </Accordion.Header>
-                  <Accordion.Body>
+                  
                     <h5>ELA- EXPEDITIONARY LEARNING & CKLA:</h5>
                     <ul>
                       <li>
@@ -293,142 +290,7 @@ export const EYFS = () => {
                         of content topics
                       </li>
                     </ul>
-                  </Accordion.Body>
-                </Accordion.Item>
-                <Accordion.Item eventKey="1">
-                  <Accordion.Header>
-                    <h5>Assessments</h5>
-                  </Accordion.Header>
-                  <Accordion.Body>
-                    <p>
-                      LECES believes in the power of assessments to inform
-                      instruction and gauge scholar mastery of grade level
-                      standards. The following assessments will be used
-                      throughout the year and scholar performance will be
-                      communicated to families through graded work packets,
-                      Powerschool gradebook, and parent conferences. Scholar
-                      performance on these assessments is the major determining
-                      factor in promotion to the next grade level as these data
-                      points show whether critical skills and grade level
-                      foundations have been mastered.
-                    </p>
-
-                    <ul>
-                      <li>
-                        NWEA Measures of Academic Progress (MAP): Provides
-                        normative data on scholars’ current skill levels in ELA
-                        and Math as compared to grade level peers
-                      </li>
-                      <li>
-                        Expeditionary Learning and Eureka Assessments: Provide
-                        authentic assessments on grade level standards based on
-                        the lessons taught in class
-                      </li>
-                      <li>
-                        Interim Assessments (K-4): Assesses scholar mastery of
-                        standards taught throughout the school year and used to
-                        predict mastery level on SCReady
-                      </li>
-
-                      <li>
-                        DIBELS/Running Records: Progress monitoring tools used
-                        to track scholar progress in-between major assessment
-                        points in the school year
-                      </li>
-                    </ul>
-                  </Accordion.Body>
-                </Accordion.Item>{" "}
-                <Accordion.Item eventKey="2">
-                  <Accordion.Header>
-                    <h5>Gifted & Talented</h5>
-                  </Accordion.Header>
-                  <Accordion.Body>
-                    <p>
-                      LECES strives to offer scholars performing above grade
-                      level the push that they need to continue to grow on their
-                      own academic journey. Below is the basic foundation that
-                      we provide for such scholars:
-                    </p>
-                    <h5>IDENTIFICATION</h5>
-                    <ul>
-                      <li>
-                        Scholars are identified formally for the Gifted and
-                        Talented Program in the Fall of 2nd Grade through the
-                        South Carolina CogAT/ITBS Assessments.
-                      </li>
-                      <li>
-                        Scholars in 5k-4th are also identified as accelerated
-                        through formative assessments such as Amplify Reading 3D
-                        and MAP as well as teacher recommendations.
-                      </li>
-                      <li>
-                        We look at a scholar’s academic/intellectual ability as
-                        well as artistic potential in functioning at a high
-                        performance level.
-                      </li>
-                      <h6>
-                        <li>Programs Offered:</li>
-                      </h6>
-                      <ol>
-                        <li>
-                          Enrichment opportunities for GT identified children
-                          and other scholars excelling in certain subjects/areas
-                          in all grades 1st-4th.
-                        </li>
-                        <li>Pull-out lessons with Instructional Leaders</li>
-                        <li>In class personalized learning opportunities</li>
-                        <li>Strings and Percussion Ensembles</li>
-                        <li>Afterschool clubs TBD</li>
-                      </ol>
-                    </ul>
-                  </Accordion.Body>
-                </Accordion.Item>{" "}
-                <Accordion.Item eventKey="3">
-                  <Accordion.Header>
-                    <h5>Special Services</h5>
-                  </Accordion.Header>
-                  <Accordion.Body>
-                    <p>
-                      Special instruction is made available to meet the needs of
-                      our children who qualify under the Individuals with
-                      Disabilities Education Act (IDEA). Scholars are served in
-                      settings appropriate for their disabilities. All
-                      information pertaining to services supplied through
-                      Special Education will only be released to individuals who
-                      have direct contact with the scholar and parent/guardian.
-                      Please inform the school of any special services your
-                      child has received prior to coming to Legacy. The
-                      guidelines followed by Legacy Early College are those
-                      established by local and federal mandates. Specific and
-                      additional information may be obtained by contacting the
-                      school’s Special Education Teacher.
-                    </p>
-                  </Accordion.Body>
-                </Accordion.Item>{" "}
-                <Accordion.Item eventKey="4">
-                  <Accordion.Header>
-                    <h5>Scholar Services Team</h5>
-                  </Accordion.Header>
-                  <Accordion.Body>
-                    <p>
-                      The Scholar Services Team at Legacy Early College
-                      Elementary School consists of the scholar services
-                      counselor, school social worker, and school psychologist.
-                      The goal of this team is to provide scholars with
-                      knowledge and support in the areas of academic
-                      deficiencies, personal, social, and emotional development,
-                      to promote positive mental health, and to assist scholars
-                      in acquiring and using life skills. This is accomplished
-                      through a comprehensive support program including
-                      individual counseling, small group counseling, and
-                      classroom lessons. Additionally, our team provides teacher
-                      and parent consulting on an as-needed basis. Our scholar
-                      services team may be contacted through our school office
-                      at 864-214-1600.
-                    </p>
-                  </Accordion.Body>
-                </Accordion.Item>{" "}
-              </Accordion>{" "}
+                c
             </div>
             <div className="col-md-5">
               <img alt="" src={Happy} width="100%" className="adj" />
@@ -445,10 +307,10 @@ export const EYFS = () => {
           <CalModal />
         </div>
 
-        <div className="col-md-7 offset-md-1">
+        {/* <div className="col-md-7 offset-md-1">
           {" "}
           <SubjectTab />
-        </div>
+        </div> */}
       </div>
     </>
   );

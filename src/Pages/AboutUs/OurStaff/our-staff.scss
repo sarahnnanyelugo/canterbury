@@ -59,15 +59,15 @@
 }
 .staff-socials {
   li {
-    font-size: 14px;
+    font-size: 18px;
     margin: 25px 18px;
     @media screen and (max-width: 820px) {
       margin: 80px 10px 0 10px;
     }
     a {
-      color: $app-color-hover;
-      &:hover {
-        color: grey;
+    color:grey !important;
+ß      &:hover {
+        color: skyblue;
       }
     }
   }

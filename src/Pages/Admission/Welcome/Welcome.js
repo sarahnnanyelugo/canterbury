@@ -61,7 +61,7 @@ export const Welcome = () => {
                 <div className="col-8 mt-2">
                   <div style={{ flexGrow: 1 }}>
                     <h6>Mrs Olamide Olaitan-Karunwi</h6>
-                    <p>Administrator; Canterbury International Schools </p>
+                    <p>Director; Canterbury International Schools </p>
                   </div>
                   <ul className="list-unstyle list-inline">
                     <li className="list-inline-item">
@@ -87,7 +87,7 @@ export const Welcome = () => {
               <div className="d-flex mt-2">
                 <div style={{ flexGrow: 1 }}>
                   <h6>Mrs Olamide Olaitan-Karunwi</h6>
-                  <p>Canterbury Schools Administrator</p>
+                  <p>Canterbury Schools Director</p>
                 </div>
                 <ul className="list-unstyle list-inline">
                   <li className="list-inline-item">
@@ -114,7 +114,7 @@ export const Welcome = () => {
               {" "}
               <h2>
                 <span>A Message</span> <br />
-                from the Administrator
+                from the Director
               </h2>
             </div>
             <div className="content">

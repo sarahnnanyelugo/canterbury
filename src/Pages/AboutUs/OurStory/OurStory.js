@@ -149,26 +149,26 @@ export const OurStory = () => {
                 {" "}
                 <CountUp
                   start={0}
-                  end={150}
+                  end={15}
                   duration={2}
-                  suffix="+"
+                  suffix="yrs+"
                   enableScrollSpy={true}
                 />{" "}
               </h1>
-              <h5>HILTOP ACRES</h5>
+              <h5>SINCE INCEPTION</h5>
             </div>{" "}
             <div className="stats-digits col-4">
               <h1>
                 {" "}
                 <CountUp
                   start={0}
-                  end={1.5}
+                  end={50}
                   duration={2}
-                  suffix=""
+                  suffix="+"
                   enableScrollSpy={true}
                 />{" "}
               </h1>
-              <h5>HOURS TO NYC</h5>
+              <h5>AWARDS & ACHIEVEMENTS</h5>
             </div>
           </div>
         </div>
@@ -214,7 +214,7 @@ export const OurStory = () => {
             </div>{" "}
             <div className="stats-digits col-4">
               <h1>6:1</h1>
-              <h5>STUDENT-FACULTY RATIO</h5>
+              <h5>STUDENT-TEACHER RATIO</h5>
             </div>{" "}
             <div className="stats-digits col-4">
               <h1>

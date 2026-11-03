@@ -14,7 +14,6 @@ import { about } from "../../../TestData/pageMenuData";
 import { PageLogo } from "../../../components/PageLogo/PageLogo";
 import { ImQuotesLeft } from "react-icons/im";
 import Values from "./Values/Values";
-import { OurWords } from "../../../components/OurWords/OurWords";
 import { Desktop, TabletAndBelow } from "../../../Utils/mediaQueries";
 import { Link } from "react-router-dom";
 
@@ -231,7 +230,6 @@ export const MissionVision = () => {
             </div>
           </div>
         </div>
-        <OurWords />
         <div className="remarkable mobile-pad">
           <center>
             <div className="col-md-5 ">

@@ -34,7 +34,7 @@ const menuItems = [
     submenu: [
       { label: "Welcome", link: "/welcome" },
       { label: "How to Apply", link: "/apply" },
-      { label: "Tuition & Fees", link: "/fees" },
+    
       { label: "Important Dates", link: "/important-dates" },
     ],
   },
@@ -195,12 +195,12 @@ export const TopNav = ({ openNav }) => {
                 </div>
                 <div className="other-links-item">
                   {" "}
-                  <Link to={"/inquire"}>
+                  <Link to={"/alumni"}>
                     <span>
                       {" "}
                       <IoNewspaperOutline />
                     </span>
-                    School News
+                    Alumni
                   </Link>{" "}
                 </div>
               </div>

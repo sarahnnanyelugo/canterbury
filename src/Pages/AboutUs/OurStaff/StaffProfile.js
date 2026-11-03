@@ -32,21 +32,7 @@ function Profile({ show, onHide, item }) {
               <p>{item.qualification}</p>
               <p>{item.profile}</p>{" "}
               <ul className="list-unstyled list-inline staff-socials">
-                <li className="list-inline-item">
-                  <Link to={"/"}>
-                    <FaFacebook />
-                  </Link>
-                </li>{" "}
-                <li className="list-inline-item">
-                  <Link to={"/"}>
-                    <FaSquareInstagram />
-                  </Link>
-                </li>{" "}
-                <li className="list-inline-item">
-                  <Link to={"/"}>
-                    <FaLinkedin />
-                  </Link>
-                </li>{" "}
+                
                 <li className="list-inline-item">
                   <Link to={"/"}>
                     <IoMail />
@@ -87,21 +73,7 @@ function StaffProfile() {
                 <em>{item.portfolio}</em>
               </p>
               <ul className="list-unstyled list-inline staff-socials">
-                <li className="list-inline-item">
-                  <Link to={"/"}>
-                    <FaFacebook />
-                  </Link>
-                </li>{" "}
-                <li className="list-inline-item">
-                  <Link to={"/"}>
-                    <FaSquareInstagram />
-                  </Link>
-                </li>{" "}
-                <li className="list-inline-item">
-                  <Link to={"/"}>
-                    <FaLinkedin />
-                  </Link>
-                </li>{" "}
+               
                 <li className="list-inline-item">
                   <Link to={"/"}>
                     <IoMail />

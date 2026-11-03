@@ -24,6 +24,7 @@ import { Tuition } from "./Pages/Admission/Tuition/Tuition";
 import { Boarding } from "./Pages/StudentLife/Boarding/Boarding";
 import { ImportantDates } from "./Pages/Admission/ImportantDates/ImportantDates";
 import { Awards } from "./Pages/AboutUs/Achievements/Achievements";
+import  Alumni from "./Pages/Alumni/Alumni";
 function App() {
   return (
     <>
@@ -33,7 +34,7 @@ function App() {
       <Desktop>
         {" "}
         <Routes>
-          <Route path="fees" element={<Tuition />} />
+          
           <Route path="/" element={<Home />} />
           <Route path="our-story" element={<OurStory />} />
           <Route path="mission" element={<MissionVision />} />
@@ -50,7 +51,9 @@ function App() {
           <Route path="boarding" element={<Boarding />} />
           <Route path="important-dates" element={<ImportantDates />} />
           <Route path="awards" element={<Awards />} />
+
         </Routes>
+       
       </Desktop>
       <TabletAndBelow>
         {" "}
@@ -69,12 +72,14 @@ function App() {
           <Route path="our-facilities" element={<OurFacilities />} />
           <Route path="our-staff" element={<OurStaff />} />
           <Route path="gallery" element={<PhotoGallery />} />
-          <Route path="fees" element={<Tuition />} />
+         
           <Route path="boarding" element={<Boarding />} />
           <Route path="important-dates" element={<ImportantDates />} />
           <Route path="awards" element={<Awards />} />
         </Routes>
       </TabletAndBelow>
+       <Routes>          <Route path="alumni" element={<Alumni />} />
+</Routes>
       <Footer />
     </>
   );

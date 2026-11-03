@@ -12,10 +12,7 @@ export const admission = [
     label: "How to Apply",
     link: "/apply",
   },
-  {
-    label: "Tuition & Fees",
-    link: "/fees",
-  },
+  
   {
     label: "Important Dates",
     link: "/important-dates",
