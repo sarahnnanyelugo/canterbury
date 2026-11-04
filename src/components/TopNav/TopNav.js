@@ -232,16 +232,16 @@ export const TopNav = ({ openNav }) => {
                     Directory
                   </Link>
                 </div>
-                {/* <div className="other-links-item">
+                <div className="other-links-item">
                   {" "}
-                  <Link to={"gallery"}>
+                  <Link to={"https://canterbury.educare.school/login"} target="_blank">
                     <span>
                       {" "}
                       <IoStorefront />
                     </span>
-                    Photo Gallery
+                    Portal
                   </Link>{" "}
-                </div> */}
+                </div>
               </div>
             </div>
           </ul>
