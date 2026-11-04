@@ -81,54 +81,22 @@ export const EYFS = () => {
         <PageMenu menuItems={academics} />
         <PageLogo />
         <div className="col-md-8 eyfs-body offset-md-2 d-md-flex mobile-pad">
+
+
+
+
+
           <div className="col-md-8">
             <h2>EARLY YEARS FOUNDATION SCHOOL</h2>
             <h6>MESSAGE FROM THE EYFS HEAD TEACHER</h6>
             <h4>Welcome to Caterbury International</h4>
-            <p>
-              I am excited to begin the academic year as the EYFS
-              Head Teacher, serving Legacy families for 14 years alongside the most
-              talented staff in Lagos State, Nigeria.
-            </p>
-            <p>
-              Our school family values academic rigor, safety, building strong
-              social skills and daily physical fitness to reach our vision of
-              every child to and through college. We believe in holding a high
-              academic bar with 80% mastery, because that will prepare our
-              scholars for lifelong success. We believe in addressing the whole
-              child and offer differentiation, support, and enrichment to meet a
-              child where he or she is by offering daily intervention to close
-              academic gaps, enrichment activities such as Future Problem
-              Solving and related arts such as music, art, STEAM lab, and media
-              encouraging our scholars to explore talents they may not have
-              known they had! Finally, we believe that elementary-aged children
-              need to move! We understand what research says about learning and
-              physical activity, which is why we are the Numnber 1 EYFS
-              in  Lagos State, Nigeria that offers physical education for every scholar,
-              every day.
-            </p>
-            <p>
-              We commit to putting “scholars before self” because our children
-              deserve only the best, but we need your partnership to ensure the
-              success of every child too. Important things you can do are:{" "}
-            </p>
-            <ol className="">
-              <li>
-                Have your child at school by <strong>8:00 am</strong> daily.
-              </li>
-              <li>
-                Check that your child is wearing <strong>sneakers</strong> and
-                in uniform before leaving home.
-              </li>
-              <li>
-                Each night, <strong>check the Caterbury School Folder </strong>
-                for homework and information from the teacher.
-              </li>
-              <li>
-                <strong>Communicate</strong> with your child’s teacher
-                frequently.
-              </li>
-            </ol>
+                        <p>Greetings to our esteemed parents, staff, wonderful children, and friends.</p>
+
+     <p>It is a pleasure to welcome you to the Early Years Foundation Stage (EYFS) of Canterbury International Schools. Today marks the beginning of new possibilities, exciting discoveries, meaningful relationships, and a lifelong love of learning.</p >
+   
+ <p>We believe every child is unique, capable, curious, and full of potential. Our goal is to provide a safe, inclusive, and nurturing environment where children feel valued and are inspired to explore. Through purposeful play, hands-on experiences, creativity, and meaningful interactions, we support their social, emotional, physical, creative, and intellectual development.</p >
+     <p>To our dear parents, we recognise that you are your child's first teachers and most important partners in this journey. We deeply value your trust, cooperation, and involvement. We believe that when the home and school work together, children receive the best possible foundation for success. We therefore encourage open communication, active participation, and a strong partnership between us.</p >
+            
             <p>
               <strong>
                 The mission of getting our scholars to and through college
@@ -154,29 +122,34 @@ export const EYFS = () => {
             </div>
           </div>
         </div>
+
+
+
+
+
+
+
         <div className="d-md-flex col-md-8 offset-md-2 mobile-pad">
           <div className="col-md-6">
             <img alt="" src={Eyfs} width="100%" className="adj" />
           </div>
           <div className="col-md-6 rudiments">
+            <p>As we move forward, our vision is to create an engaging learning experience that broadens children's horizons, celebrates diversity, and develops international-mindedness. We want our children to understand their world, appreciate different cultures, respect others, and become confident global citizens.
+</p>
+                              <p>Dear parents and friends, at Canterbury, we do not simply prepare children for the next class; we prepare them for life. We are committed to making every learning experience meaningful, every milestone memorable, and every child's journey special.
+
             <p>
-              We will strive to create a school atmosphere in which every
-              scholar can find success through hard work.
+Once again, thank you for being part of our EYFS family. We look forward to a rewarding partnership filled with growth, discovery, laughter, and remarkable achievements.
+</p >
+
             </p>
             <p>
-              Subject areas taught include: English Language Arts (English,
-              reading, spelling, writing, and speaking), mathematics, science,
-              social studies, health, art, music, and physical education.{" "}
+Together, let us build strong foundations, nurture bright minds, and inspire limitless possibilities.
             </p>
             <p>
-              Special efforts are made to meet the individual needs of our
-              scholars through individualized instruction, small group
-              instruction, and the use of technological devices.
+Thank you, and God bless you all.
             </p>
-            <p>
-              Our school has clearly defined learning objectives following the
-               Lagos State Standards for College and Career Readiness.
-            </p>
+           <h6>Mrs Ude (HOD EYFS)</h6>
           </div>
         </div>
         <div className="col-md-8 offset-md-2 row row-cols-2 row-cols-lg-5 g-0 g-lg-0 prowess">
@@ -290,7 +263,7 @@ export const EYFS = () => {
                         of content topics
                       </li>
                     </ul>
-                
+                c
             </div>
             <div className="col-md-5">
               <img alt="" src={Happy} width="100%" className="adj" />

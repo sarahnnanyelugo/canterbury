@@ -285,7 +285,7 @@ const Alumni = () => {
   const currentStory = stories[activeStory];
 
   return (
-    <main className="alumni-page">
+    <main className="alumni-page col-md-10 offset-md-1">
 
       {/* ===================================
           HERO SECTION
