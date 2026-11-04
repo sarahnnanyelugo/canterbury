@@ -103,58 +103,24 @@ export const Primary = () => {
             <h6>MESSAGE FROM THE ELEMENTARY PRINCIPAL</h6>
             <h4>Welcome to Caterbury International</h4>
             <p>
-              I am excited to begin this academic year as the Elementary School
-              Principal, serving Legacy families for 14 years alongside the most
-              talented staff in Lagos Nigeria.
+              Welcome to the Junior School of Canterbury International School! <br / >
+It is my pleasure to welcome you to the Junior School of Canterbury International School, a vibrant learning community where young minds are nurtured, talents are discovered, potential is developed and lifelong foundations for success are established.
+At Canterbury International School, we believe that every child is unique and deserves an enriching educational experience that recognises their individual abilities, encourages curiosity and inspires a genuine love for learning.
             </p>
+            <h6>Our School Structure and Curriculum
+</h6>
             <p>
-              Our school family values academic rigor, safety, building strong
-              social skills and daily physical fitness to reach our vision of
-              every child to and through college. We believe in holding a high
-              academic bar with 80% mastery, because that will prepare our
-              scholars for lifelong success. We believe in addressing the whole
-              child and offer differentiation, support, and enrichment to meet a
-              child where he or she is by offering daily intervention to close
-              academic gaps, enrichment activities such as Future Problem
-              Solving and related arts such as music, art, STEAM lab, and media
-              encouraging our scholars to explore talents they may not have
-              known they had! Finally, we believe that elementary-aged children
-              need to move! We understand what research says about learning and
-              physical activity, which is why we are the number 1 elementary school
-              in Lagos Nigeria that offers physical education for every scholar,
-              every day.
+The Junior School comprises our Kindergarten and Primary sections, catering for children from the early years through to the end of primary education. Our Kindergarten section includes Toddlers 1 and 2, as well as KG 1 and KG 2, while our Primary section runs from Year 1 to Year 6.
+Our educational programme is built around a carefully integrated blend of the British and Nigerian curricula, providing our pupils with a balanced, broad-based and internationally relevant educational experience. This approach combines the academic depth, skills-based learning and global perspectives of the British curriculum with the cultural awareness, national values and essential learning requirements of the Nigerian curriculum.
+Through this blend, we aim to develop pupils who are academically competent, culturally grounded, globally minded and adequately prepared for future educational opportunities and challenges.
             </p>
+            <h6>Our Commitment to Excellence
+</h6>
             <p>
-              We commit to putting “scholars before self” because our children
-              deserve only the best, but we need your partnership to ensure the
-              success of every child too. Important things you can do are:{" "}
-            </p>
-            <ol className="">
-              <li>
-                Have your child at school by <strong>8:00 am</strong> daily.
-              </li>
-              <li>
-                Check that your child is wearing <strong>the approved</strong> school
-                 uniform before leaving home.
-              </li>
-              <li>
-                Each night, <strong>check the Caterbury School Folder </strong>
-                for homework and information from the teacher.
-              </li>
-              <li>
-                <strong>Communicate</strong> with your child’s teacher
-                frequently.
-              </li>
-            </ol>
-            <p>
-              <strong>
-                The mission of getting our scholars to and through college
-                begins now!
-              </strong>
-            </p>
-            <p>With Caterbury International !</p>
-            <br />
-            {/* <p>Mrs. Schrimmer</p> */}
+As the Academic Lead of the Junior School, I work closely with our dedicated team of teachers and support staff to ensure that teaching, learning and pupil development remain at the heart of everything we do.
+We are committed to maintaining high academic standards, promoting effective teaching practices, providing meaningful learning experiences and creating opportunities for every child to make measurable progress. We also believe that a strong partnership between the school and parents is essential to the successful development of every learner.
+We therefore encourage open communication, active parental involvement and shared responsibility in supporting our children's academic, social, emotional and personal growth.            </p>
+            
           </div>
           <div className="col-md-3 offset-md-1">
             <div className="declare">
@@ -177,25 +143,53 @@ export const Primary = () => {
           </div>
           <div className="col-md-6 rudiments2">
             <p>
-              We will strive to create a school atmosphere in which every
-              scholar can find success through hard work.
+             We recognise that education extends beyond textbooks, classroom lessons and academic assessments. A truly enriching educational experience must provide children with opportunities to discover their interests, explore their talents, develop practical skills and build confidence.
+For this reason, we offer a variety of extracurricular activities designed to promote physical fitness, creativity, intellectual development, teamwork and personal expression. These include:
             </p>
-            <p>
-              Subject areas taught include: English Language Arts (English,
-              reading, spelling, writing, and speaking), mathematics, science,
-              social studies, health, art, music, and physical education.{" "}
-            </p>
-            <p>
-              Special efforts are made to meet the individual needs of our
-              scholars through individualized instruction, small group
-              instruction, and the use of technological devices.
-            </p>
-            <p>
-              Our school has clearly defined learning objectives following the
-             Lagos State Standards for College and Career Readiness.
-            </p>
+            <ul>
+            <li> <strong>HIIT and Physical Fitness:</strong> Encouraging healthy habits, physical endurance, coordination and an active lifestyle.</li>
+ <li>
+              <strong>Coding:</strong> Introducing pupils to computational thinking, digital literacy, creativity and foundational technology skills.
+
+            </li>
+            <li>
+            <strong> Ballet:</strong> Developing grace, balance, coordination, discipline and artistic expression.
+
+            </li>
+            <li><strong>Hip-Hop Dance</strong>: Providing opportunities for creative movement, rhythm, confidence and self-expression.
+</li>
+<li><strong>Chess Club:</strong> Strengthening strategic thinking, concentration, logical reasoning and decision-making.
+</li>
+<li><strong>Football Club:</strong> Promoting teamwork, sportsmanship, discipline, resilience and physical development.
+</li>
+<li><strong>Swimming:</strong> Building water confidence, coordination, physical fitness and essential swimming skills.
+</li>
+<li><strong>Home Makers:</strong> Developing creativity, practical life skills, resourcefulness and independence.
+</li>
+
+            </ul>
+           <p>In addition to these activities, we continually seek opportunities to expose our pupils to enriching experiences, competitions, educational programmes, collaborative projects and other activities that broaden their horizons and help them discover their individual strengths.
+</p>
+
           </div>
         </div>
+        <div className="col-md-10 offset-md-1">
+                      <h6>A Future of Possibilities
+</h6>
+
+          
+          <p>At Canterbury International School Junior School, our aspiration is not simply to prepare children for their next class or examination, but to equip them with the knowledge, skills, values and confidence they need to navigate an ever-changing world.
+We want our pupils to become thoughtful problem-solvers, creative thinkers, responsible citizens and compassionate individuals who understand the value of hard work, integrity, teamwork and excellence.
+As we continue this journey of discovery, growth and achievement, we invite you, our parents and prospective families, to partner with us in making every learning experience count.</p>
+  <p>Once again, welcome to the Junior School of Canterbury International School, where every child matters and every potential deserves an opportunity to flourish.
+</p>
+<p>Warm regards, <br />
+<strong>Kolawole A.M.</strong> <br />
+<em>Academic Lead – Junior School Canterbury International School</em>
+</p>
+</div>
+        
+      
         <div className="col-md-8 offset-md-2 row row-cols-3 row-cols-lg-5 g-0 g-lg-0 prowess">
           <div className="col">
             <div className="prowess-inner">

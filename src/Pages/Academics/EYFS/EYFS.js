@@ -195,7 +195,7 @@ Thank you, and God bless you all.
           </div>
         </div>
         <div className="col-md-10 offset-md-1 elementary-details">
-          <h2>The Elementary Campus</h2>
+          <h2>The EYFS Campus</h2>
           <div className="d-md-flex">
             <div
               className="col-md-7"
@@ -205,65 +205,7 @@ Thank you, and God bless you all.
             
                     <h5>Curriculum</h5>
                   
-                    <h5>ELA- EXPEDITIONARY LEARNING & CKLA:</h5>
-                    <ul>
-                      <li>
-                        K-2: Core Module Lessons, Reading Foundations Block,
-                        Learning Labs (as applicable)
-                      </li>
-                      <li>
-                        3-4: Core Module Lessons, Additional Language Learning
-                        Block
-                      </li>
-                      <li>
-                        Personalized Learning: RAZ-Kids, IXL and Independent
-                        Reading
-                      </li>
-                      <li>
-                        Small-Group Intervention: Project Read, Wordflight and
-                        Reading Horizons.
-                      </li>
-                    </ul>
-                    <h5>MATH- EUREKA</h5>
-                    <ul>
-                      <li>
-                        Core Lessons including fact fluency, problem solving,
-                        math modeling including the use of
-                        manipulatives/pictures, and mathematical explanations
-                      </li>
-                      <li>Personalized Learning: IXL and Zearn</li>
-                      <li>
-                        Small-Group Intervention: Zearn, Manipulative Practice,
-                        Guided Math Approach
-                      </li>
-                    </ul>
-                    <ul>
-                      {" "}
-                      <h5>INDEPENDENT WORK STATIONS</h5>
-                      <li>
-                        Independent work stations incorporating independent
-                        activities for core concepts that incorporate ELA
-                        standards and applications
-                      </li>
-                    </ul>
-                    <ul>
-                      {" "}
-                      <h5>STEAM LAB</h5>
-                      <li>
-                        Provides hands on learning to connect classroom
-                        instruction to application
-                      </li>
-                    </ul>
-                    <ul>
-                      {" "}
-                      <h5>LIBRARY</h5>
-                      <li>
-                        Provides expansion upon Social Studies topics and
-                        additional research blocks for more in depth exploration
-                        of content topics
-                      </li>
-                    </ul>
-                c
+                    /////////
             </div>
             <div className="col-md-5">
               <img alt="" src={Happy} width="100%" className="adj" />
