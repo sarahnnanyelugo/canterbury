@@ -63,7 +63,7 @@ export const Apply = () => {
                 Begin <span style={{ color: "#de7c0d" }}>Your Journey</span>
               </h1>
               <p style={{ color: "#fff" }}>WE CAN'T WAIT TO HAVE YOU.</p>
-              <button>Apply Today </button>
+            <Link to={"https://canterbury.educare.school/login"} target="_blank" className="portal-btn">Apply Today</Link>
             </div>
           </center>
         </div>

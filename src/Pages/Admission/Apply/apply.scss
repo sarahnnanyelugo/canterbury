@@ -188,3 +188,12 @@
   font-weight:bold;
   font-size:18px
 }
+.portal-btn{
+  Color:#fff;
+  border: solid 1px #fff;
+  padding:10px;
+  text-decoration: none;
+  &:hover{
+    background:grey;
+  }
+}
