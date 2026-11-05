@@ -205,7 +205,7 @@ Thank you, and God bless you all.
             
                     <h5>Curriculum</h5>
                   
-                    /////////
+                  
             </div>
             <div className="col-md-5">
               <img alt="" src={Happy} width="100%" className="adj" />
