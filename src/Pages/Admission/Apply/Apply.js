@@ -272,7 +272,7 @@ export const Apply = () => {
               <p>
                 If you have any additional questions along the way, please call
                 the admission office at <br />
-                +234 818 868 9843 or email us at
+                +234 802 499 4906 or email us at
                 <a href="mailto:  admission@canterburyint.org">
                   {" "}
                   admission@canterburyint.org

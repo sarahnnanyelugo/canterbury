@@ -50,28 +50,32 @@ const DriveFolderSlider = ({ folderUrl, apiKey }) => {
 
   if (imageUrls.length === 0) return <div>Loading images...</div>;
 
-  return (
-    <div className="flex flex-col items-center space-y-2">
-      {/* <div className="w-full max-w-md aspect-video overflow-hidden rounded-xl border shadow relative">
-        <img
-          src={imageUrls[currentIndex]}
-          alt={`Slide ${currentIndex + 1}`}
-          className="w-full h-full object-contain transition duration-300"
-        />
-      </div>
-      <div className="flex space-x-4">
-        <button onClick={prevSlide}>Previous</button>
-        <button onClick={nextSlide}>Next</button>
-      </div>
-      <div className="text-sm text-gray-500">
-        {currentIndex + 1} / {imageUrls.length}
-      </div> */}
-      <iframe 
-  src={`https://drive.google.com/embeddedfolderview?id=${imgFolder}#grid`} 
-  style={{"width":"100%", "height":"600px", "border":"0"}}>
-</iframe>
+return (
+ <>
+ {/* <div className="flex flex-col items-center space-y-2">
+    <div className="w-full max-w-md aspect-video overflow-hidden rounded-xl border shadow relative">
+      <img
+        src={imageUrls[currentIndex]}
+        alt={`Slide ${currentIndex + 1}`}
+        className="w-full h-full object-contain transition duration-300"
+      />
     </div>
-  );
+    <div className="flex space-x-4">
+      <button onClick={prevSlide}>Previous</button>
+      <button onClick={nextSlide}>Next</button>
+    </div>
+    <div className="text-sm text-gray-500">
+      {currentIndex + 1} / {imageUrls.length}
+    </div>
+    </div> */}
+    
+    <iframe 
+      src={`https://drive.google.com/embeddedfolderview?id=${imgFolder}#grid`} 
+      style={{"width":"100%", "height":"600px", "border":"0"}}
+    />
+
+ </>
+);
 };
 
 export default DriveFolderSlider;
