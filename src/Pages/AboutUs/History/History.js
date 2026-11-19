@@ -94,33 +94,125 @@ export const History = () => {
               <Accordion defaultActiveKey="0" flush>
                 <Accordion.Item eventKey="0">
                   <Accordion.Header>
-                    <h5>Evolution & Growth</h5>
+                    <h5>THE CANTERBURY JOURNEY</h5>
                   </Accordion.Header>
                   <Accordion.Body>
+                    <h4>A Story of Faith, Purpose, Growth and Excellence</h4>
                     <p>
-                      In the fall of 1914, schoolmaster Dr. Nelson Hume and
-                      entrepreneur Henry Havemeyer began working together on a
-                      bold dream—to start a school operated by Catholic laymen
-                      who, independent of a religious order, would prepare boys
-                      for the best colleges and universities in the country
-                      while nurturing them in their faith.
+                      Every great journey begins with a vision, and ours began
+                      with a heart for God and a passion for nurturing young
+                      lives.
                     </p>
                     <p>
-                      In seeking a location for the new boarding school, Dr.
-                      Hume wanted proximity to New York City, yet desired the
-                      allure of a rural backdrop. He discovered this in New
-                      Milford, Connecticut, atop a hill near Elkington Farm.
-                      With its three main buildings and vast playing field,
-                      shaded pathways, and striking elms, Dr. Hume instantly
-                      recognized it as the ideal spot.
+                      On 6 January 2003, Canterbury International School
+                      opened its doors in two duplexes in Ajah, Lagos, with
+                      just six pupils and a conviction that would become the
+                      foundation of everything we stand for. Founded on the
+                      desire to raise children for the Kingdom of God, the
+                      vision was clear: to nurture individuals who would be
+                      academically excellent, morally upright and equipped to
+                      make a meaningful global impact as responsible citizens
+                      of their country and the world.
                     </p>
                     <p>
-                      Dr. Hume would serve as Canterbury’s founding Headmaster
-                      until 1948 and as its initial Director of Admission. The
-                      first boy to officially enroll at Canterbury was Cyril
-                      Clemens, Mark Twain’s distant cousin, followed by Henry
-                      Havemeyer’s son, Henry. They and an additional 16 students
-                      in the School’s charter class started in the fall of 1915.
+                      Over two decades later, that vision remains unchanged.
+                      What has changed is the size of the dream, the reach of
+                      our impact and the many lives that have become part of
+                      our story.
+                    </p>
+                    <p>
+                      From our humble beginnings, Canterbury has grown into a
+                      thriving educational community of over 350 students,
+                      supported by a dedicated team of passionate educators
+                      and professionals. The introduction of our High School
+                      in September 2006 and the establishment of our Boarding
+                      House in 2007 were defining milestones in our
+                      development. Over the years, we have continued to invest
+                      in our facilities, strengthen our workforce, embrace
+                      technology and improve our academic offerings.
+                    </p>
+                    <p>
+                      Our educational approach has evolved into a carefully
+                      integrated blend of the British and Nigerian curricula,
+                      enriched by quality learning resources and international
+                      standards. Our growing involvement in professional
+                      associations, international partnerships and
+                      recognitions, including the British Council
+                      International School Award and Pearson Partner
+                      Institution status, reflects our determination to remain
+                      progressive, relevant and committed to educational
+                      excellence.
+                    </p>
+                    <p>
+                      Yet, our greatest achievements cannot be measured by
+                      buildings, numbers or accolades alone. They are found in
+                      the lives of our students and the remarkable journeys of
+                      our graduates. From doctors and accomplished
+                      professionals to individuals making their mark in
+                      multinational organisations and on global platforms, our
+                      alumni continue to demonstrate the possibilities that
+                      emerge when knowledge, character and purpose are
+                      nurtured together.
+                    </p>
+                    <p>
+                      At Canterbury, we believe education must go beyond the
+                      classroom. Our Christian faith is woven into the fabric
+                      of our institution, influencing our decisions,
+                      relationships, activities and approach to learning. In
+                      2020, we formally articulated our identity through six
+                      core values: Commitment, Integrity, Impact, Teamwork,
+                      Excellence and Faith in God. These are more than guiding
+                      principles; they are the standards by which we measure
+                      our growth and the character we seek to instil in every
+                      member of our community.
+                    </p>
+                    <p>
+                      Our commitment to making a difference also extends
+                      beyond our school gates through scholarship support for
+                      children from low-income backgrounds, annual visits to
+                      orphanages and engagement with underserved communities.
+                    </p>
+                    <p>
+                      Our journey has not been without its challenges. The
+                      COVID-19 pandemic tested our resilience and
+                      adaptability, but our embrace of technology and
+                      purposeful organisational strategies enabled us to
+                      navigate that period successfully, emerging stronger and
+                      better equipped for the future.
+                    </p>
+                    <p>
+                      We remain deeply grateful to the parents who have
+                      trusted us, the staff who have served with dedication
+                      and the students and alumni who continue to make us
+                      proud. Their contributions, encouragement and
+                      recommendations have been invaluable in shaping the
+                      Canterbury story.
+                    </p>
+                    <p>
+                      As we look to the future, our aspirations include
+                      establishing a permanent home with enhanced facilities,
+                      expanding our reach, strengthening our academic
+                      offerings and achieving even greater recognition locally
+                      and internationally.
+                    </p>
+                    <p>
+                      Our journey is far from over. We remain committed to
+                      raising a generation of Christ-centred individuals who
+                      will lead with integrity, serve with purpose, pursue
+                      excellence and make a lasting impact wherever they go.
+                    </p>
+                    <p>
+                      From six pupils in two duplexes to a growing community
+                      of over 350 students, the story of Canterbury is proof
+                      that vision, hard work, unwavering commitment and faith
+                      in God can produce something truly remarkable.
+                    </p>
+                    <p>
+                      This is our journey. This is our legacy in the making.
+                      This is Canterbury.
+                    </p>
+                    <p>
+                      With God, all things are possible.
                     </p>
                   </Accordion.Body>
                 </Accordion.Item>
