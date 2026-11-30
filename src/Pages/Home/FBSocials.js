@@ -64,7 +64,7 @@ const FBSocials = () => {
             style={{ width: "100%", margin: "20px auto" }}
           >
             <a href="https://www.facebook.com/canterburyint">
-              British Spring College
+             Canterbury International School
             </a>
           </blockquote>
         </div>
