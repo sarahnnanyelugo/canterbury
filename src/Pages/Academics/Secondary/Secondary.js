@@ -91,7 +91,7 @@ export const Secondary = () => {
           <div className="col-md-8">
             <h2>High SCHOOL</h2>
             <h6>MESSAGE FROM THE HIGH SCHOOL PRINCIPAL</h6>
-            <h4>Welcome to Caterbury International</h4>
+            <h4>Welcome to Canterbury International</h4>
             <p>
               I am excited to begin the 2024-25 academic year as the Elementary
               Principal, serving Legacy families for 14 years alongside the most
@@ -119,29 +119,14 @@ export const Secondary = () => {
               deserve only the best, but we need your partnership to ensure the
               success of every child too. Important things you can do are:{" "}
             </p>
-            <ol className="">
-              <li>
-                Have your child at school by <strong>8:00 am</strong> daily.
-              </li>
-              <li>
-                Check that your child is wearingthe approved school uniform for the day
-              </li>
-              <li>
-                Each night, <strong>check the Caterbury School Folder </strong>
-                for homework and information from the teacher.
-              </li>
-              <li>
-                <strong>Communicate</strong> with your child’s teacher
-                frequently.
-              </li>
-            </ol>
+           
             <p>
               <strong>
                 The mission of getting our scholars to and through college
                 begins now!
               </strong>
             </p>
-            <p>With Caterbury International !</p>
+            <p>With Canterbury International !</p>
             <br />
             {/* <p>Mrs. Schrimmer</p> */}
           </div>
@@ -186,7 +171,7 @@ export const Secondary = () => {
           </div>
         </div>
         <div className="col-md-8 offset-md-2 row row-cols-2 row-cols-lg-5 g-0 g-lg-0 prowess mobile-pad">
-          <div className="col">
+          {/* <div className="col">
             <div className="prowess-inner">
               <FaComputerMouse className="icon" />
 
@@ -201,7 +186,7 @@ export const Secondary = () => {
               <h3>30minutes</h3>
               <p>Every scholar, every day</p>
             </div>
-          </div>{" "}
+          </div>{" "} */}
           <div className="col">
             <div className="prowess-inner">
               <MdOutlineCleanHands className="icon" />
@@ -210,7 +195,7 @@ export const Secondary = () => {
               <p>Healthy learning environment</p>
             </div>
           </div>{" "}
-          <div className="col">
+          {/* <div className="col">
             <div className="prowess-inner">
               <SiElectronbuilder className="icon" />
 
@@ -225,7 +210,7 @@ export const Secondary = () => {
               <h3>100%</h3>
               <p>Medical record documentation</p>
             </div>
-          </div>
+          </div> */}
         </div>
         <div className="col-md-10 offset-md-1 d-md-flex elementary-details mobile-pad">
           <div className="col-md-7">

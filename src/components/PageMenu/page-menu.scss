@@ -77,24 +77,32 @@
 }
 .mobile-menu{
   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-  margin-top:-40px;
+  margin-top:-20px;
   border-radius:10px;
+padding-top:0;
+  h6{font-size:14px;}
   span{font-size:25px;}
   .accordion-button::after {
       display: none;}
 
             .accordion {
               border: none !important;
-              --bs-accordion-border-color: #fff !important
+              --bs-accordion-border-color: #fff !important;
+               
+
             }
-      
+      .accordion-button{
+ padding-top:0;
+ padding-bottom:0;
+      }
             .accordion-button:not(.collapsed) {
               background-color: #fff !important;
+             
             }
       
             .accordion-button:focus {
               z-index: 3;
-              font-size: 20px;
+              font-size: 15px;
               outline: 0;
               box-shadow: none !important;
               

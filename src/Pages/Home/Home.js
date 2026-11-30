@@ -469,8 +469,7 @@ export const Home = () => {
                     <span>
                       <BiSolidQuoteAltLeft />
                     </span>
-                    The moral and academic values I witnessed in British Spring
-                    College is remarkable.
+                    The moral and academic values I witnessed in Canterbury International School is remarkable.
                     <span>
                       <BiSolidQuoteAltRight />
                     </span>
@@ -501,7 +500,7 @@ export const Home = () => {
                       <BiSolidQuoteAltLeft />
                     </span>
                     I am impressed with the performance of my children since
-                    they joined Canterbury International School, Awka; they have
+                    they joined Canterbury International School; they have
                     improved academically and morally.
                     <span>
                       <BiSolidQuoteAltRight />

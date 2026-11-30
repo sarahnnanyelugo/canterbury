@@ -75,7 +75,7 @@ export const EYFS = () => {
           </div>
           <TabletAndBelow>
             {" "}
-            <p>Building Bright Futures, One Little Step at a Time.</p>
+            <p style={{fontSize:"17px"}}>Building Bright Futures, One Little Step at a Time.</p>
           </TabletAndBelow>
         </div>{" "}
         <PageMenu menuItems={academics} />
@@ -89,7 +89,7 @@ export const EYFS = () => {
           <div className="col-md-8">
             <h2>EARLY YEARS FOUNDATION SCHOOL</h2>
             <h6>MESSAGE FROM THE EYFS HEAD TEACHER</h6>
-            <h4>Welcome to Caterbury International</h4>
+            <h4>Welcome to Canterbury International</h4>
                         <p>Greetings to our esteemed parents, staff, wonderful children, and friends.</p>
 
      <p>It is a pleasure to welcome you to the Early Years Foundation Stage (EYFS) of Canterbury International Schools. Today marks the beginning of new possibilities, exciting discoveries, meaningful relationships, and a lifelong love of learning.</p >
@@ -103,9 +103,9 @@ export const EYFS = () => {
                 begins now!
               </strong>
             </p>
-            <p>With Caterbury International !</p>
+            <p>With Canterbury International !</p>
             <br />
-            {/* <p>Mrs. Schrimmer</p> */}
+          
           </div>
           <div className="col-md-3 offset-md-1">
             <div className="declare">
@@ -153,7 +153,7 @@ Thank you, and God bless you all.
           </div>
         </div>
         <div className="col-md-8 offset-md-2 row row-cols-2 row-cols-lg-5 g-0 g-lg-0 prowess">
-          <div className="col">
+          {/* <div className="col">
             <div className="prowess-inner">
               <FaComputerMouse className="icon" />
 
@@ -168,7 +168,7 @@ Thank you, and God bless you all.
               <h3>30minutes</h3>
               <p>Every scholar, every day</p>
             </div>
-          </div>{" "}
+          </div>{" "} */}
           <div className="col">
             <div className="prowess-inner">
               <MdOutlineCleanHands className="icon" />
@@ -177,7 +177,7 @@ Thank you, and God bless you all.
               <p>Healthy learning environment</p>
             </div>
           </div>{" "}
-          <div className="col">
+          {/* <div className="col">
             <div className="prowess-inner">
               <SiElectronbuilder className="icon" />
 
@@ -192,9 +192,9 @@ Thank you, and God bless you all.
               <h3>100%</h3>
               <p>Medical record documentation</p>
             </div>
-          </div>
+          </div> */}
         </div>
-        <div className="col-md-10 offset-md-1 elementary-details">
+        {/* <div className="col-md-10 offset-md-1 elementary-details">
           <h2>The EYFS Campus</h2>
           <div className="d-md-flex">
             <div
@@ -211,7 +211,10 @@ Thank you, and God bless you all.
               <img alt="" src={Happy} width="100%" className="adj" />
             </div>
           </div>
-        </div>
+        </div> */}
+
+
+
       </div>
       <div
         className="col-md-10 offset-md-1 d-md-flex mt-5"

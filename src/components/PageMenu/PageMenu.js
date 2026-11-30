@@ -37,7 +37,7 @@ const PageMenu = ({ menuItems }) => {
           <Accordion defaultActiveKey="">
             <Accordion.Item eventKey="0">
               <Accordion.Header className="d-flex">
-                <h6 style={{ flexGrow: 1 }}> MENU </h6>
+                <h6 style={{ flexGrow: 1, fontSize:"12px" }}> MENU </h6>
                 <span>
                   <CiMenuKebab />
                 </span>

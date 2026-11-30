@@ -100,8 +100,8 @@ export const Primary = () => {
         <div className="col-md-8 eyfs-body offset-md-2 d-md-flex mobile-pad">
           <div className="col-md-8">
             <h2>ELEMENTARY SCHOOL</h2>
-            <h6>MESSAGE FROM THE ELEMENTARY PRINCIPAL</h6>
-            <h4>Welcome to Caterbury International</h4>
+            <h6>MESSAGE FROM THE ELEMENTARY SCHOOL PRINCIPAL</h6>
+            <h4>Welcome to Canterbury International</h4>
             <p>
               Welcome to the Junior School of Canterbury International School! <br / >
 It is my pleasure to welcome you to the Junior School of Canterbury International School, a vibrant learning community where young minds are nurtured, talents are discovered, potential is developed and lifelong foundations for success are established.
@@ -191,7 +191,7 @@ As we continue this journey of discovery, growth and achievement, we invite you,
         
       
         <div className="col-md-8 offset-md-2 row row-cols-3 row-cols-lg-5 g-0 g-lg-0 prowess">
-          <div className="col">
+          {/* <div className="col">
             <div className="prowess-inner">
               <FaComputerMouse className="icon" />
 
@@ -206,7 +206,7 @@ As we continue this journey of discovery, growth and achievement, we invite you,
               <h3>30minutes</h3>
               <p>Every scholar, every day</p>
             </div>
-          </div>{" "}
+          </div>{" "} */}
           <div className="col">
             <div className="prowess-inner">
               <MdOutlineCleanHands className="icon" />
@@ -215,22 +215,22 @@ As we continue this journey of discovery, growth and achievement, we invite you,
               <p>Healthy learning environment</p>
             </div>
           </div>{" "}
-          <div className="col">
+          {/* <div className="col">
             <div className="prowess-inner">
               <SiElectronbuilder className="icon" />
 
               <h3>Building a Foundation</h3>
               <p>Academic, Nutrition, and Fitness mastery</p>
             </div>
-          </div>{" "}
-          <div className="col">
+          </div>{" "} */}
+          {/* <div className="col">
             <div className="prowess-inner">
               <FaNotesMedical className="icon" />
 
               <h3>100%</h3>
               <p>Medical record documentation</p>
             </div>
-          </div>
+          </div> */}
         </div>
         <div className="col-md-10 offset-md-1 elementary-details mobile-pad d-md-flex">
           <div className="col-md-7">
@@ -261,9 +261,9 @@ As we continue this journey of discovery, growth and achievement, we invite you,
                     </ul>
                   </div>
                   <h5>Year 1 - 3</h5>
-                  <div className="d-flex">
+                  <div className="d-md-flex">
                     {" "}
-                    <ul>
+                    <ul className="col-6">
                       <li>Mathematics</li>
                       <li>
                         English Language (Grammar, Comprehension,
@@ -276,7 +276,7 @@ As we continue this journey of discovery, growth and achievement, we invite you,
                       <li>Music</li>
                       <li>Fine Art</li>
                     </ul>{" "}
-                    <ul>
+                    <ul className="col-6">
                       <li>Christian Religious Studies</li>
                       <li>Civic Education</li>
                       <li>Social Studies</li>
@@ -289,7 +289,7 @@ As we continue this journey of discovery, growth and achievement, we invite you,
                     </ul>
                   </div>
                   <h5>Year 4 - 6</h5>
-                  <div className="d-flex">
+                  <div className="d-md-flex">
                     {" "}
                     <ul>
                       <li>Mathematics</li>
