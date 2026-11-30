@@ -40,7 +40,7 @@ const FBSocials = () => {
     <div ref={headingRef}>
       {" "}
       <div
-        className="ig-social"
+        className=""
         style={{
           width: "100%",
           transform: inViewHeading ? "translateX(0)" : "translateX(-100px)",

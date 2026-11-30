@@ -83,7 +83,7 @@ export const Home = () => {
   }, []);
 
   const calcScale = function (scale) {
-    console.log(scale);
+    // console.log(scale);
     if (scale <= 0.5) return scale * 100;
     if (scale <= 0.54) return scale * 200;
     if (scale <= 0.6) return scale * 300;
@@ -91,7 +91,7 @@ export const Home = () => {
     return scale * 6000;
   };
   const calcTranslate = function (shift) {
-    console.log("scroll-Y: " + yScroll, "shift: " + shift);
+    // console.log("scroll-Y: " + yScroll, "shift: " + shift);
     // return yScroll >= 190 ? -(yScroll - shift) : -Math.min(shift * 3, 50);
 
     return -Math.min(shift * 12, 270);
@@ -103,7 +103,7 @@ export const Home = () => {
   }, [yScroll]);
   const calculateOpacity = function () {
     const sc = yScroll / 1000;
-    console.log("sc: " + sc);
+    // console.log("sc: " + sc);
     return Math.min(sc < 0.8 ? sc * 0.05 : sc, 1);
   };
   useEffect(() => {
@@ -522,16 +522,25 @@ export const Home = () => {
 
       <div
         style={{ background: "#d4d6e3" }}
-        className="social-media-div mobile-pad"
+        className="social-media-div mobile-pad d-md-flex"
       >
+       <div className="col-md-4"> 
         <SectionHeading
           text1="OUR SOCIAL"
-          text2="media pages"
+       
           color1="#54020a"
+          
+        />
+
+         <SectionHeading
+         
+          text2="media pages"
+         
           color2="#2d79c5"
         />
-        <br />
-        <div className="col-md-10 offset-md-1 d-md-flex">
+        </div>
+       
+        <div className="col-md-7 offset-md d-md-flex">
           <div className="col-md-4">
             <small>
               <span>

@@ -49,21 +49,24 @@ const YouTube = () => {
   const featuredPost = YoutubePosts[featuredIndex];
 
   return (
-    <div ref={headingRef}>
+    <div ref={headingRef} style={{background:"white"}}>
       <div
-        className="ig-social twitter"
+        className=""
         style={{
-          width: "100%",
+          // width: "100%",
           transform: inViewHeading ? "translateX(0)" : "translateX(100px)",
           opacity: inViewHeading ? 1 : 0,
           transition: "transform 2s ease, opacity 2s ease",
+         background:"rgb(212, 214, 227)"
+         
         }}
       >
         {featuredPost && (
-          <div>
+          <div >
             <iframe
-              width="100%"
-              height="350"
+              // width="100%"
+              
+              height="450"
               src={getYouTubeEmbedUrl(featuredPost.url)}
               title={`Featured YouTube video ${featuredPost.id}`}
               frameBorder="0"
