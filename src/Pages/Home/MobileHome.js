@@ -301,8 +301,7 @@ export const MobileHome = () => {
                       <span>
                         <BiSolidQuoteAltLeft />
                       </span>
-                      The moral and academic values I witnessed in British
-                      Spring College is remarkable.
+                      The moral and academic values I witnessed in Canterbury International School is remarkable.
                       <span>
                         <BiSolidQuoteAltRight />
                       </span>
