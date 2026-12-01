@@ -35,7 +35,7 @@ export const Apply = () => {
           <h3>The Admissions Process</h3>
      
                  <h4>Our admission process and requirements can be accessed through our official portal below;</h4>
-                 <Link to={"https://canterbury.educare.school/login"} target="_blank" className="portal">https://canterbury.educare.school/login</Link>
+                 <Link to={"https://canterbury.educare.school/admission-form"} target="_blank" className="portal">https://canterbury.educare.school/admission-form</Link>
 
         </div>
 
@@ -63,7 +63,7 @@ export const Apply = () => {
                 Begin <span style={{ color: "#de7c0d" }}>Your Journey</span>
               </h1>
               <p style={{ color: "#fff" }}>WE CAN'T WAIT TO HAVE YOU.</p>
-            <Link to={"https://canterbury.educare.school/login"} target="_blank" className="portal-btn">Apply Today</Link>
+            <Link to={"https://canterbury.educare.school/admission-form"} target="_blank" className="portal-btn">Apply Today</Link>
             </div>
           </center>
         </div>

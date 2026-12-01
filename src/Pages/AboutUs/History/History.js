@@ -157,7 +157,7 @@ export const History = () => {
           </div>
         </center>
 
-        <div className="remarkable2 mobile-pad">
+        {/* <div className="remarkable2 mobile-pad">
           <center>
             <div className="col-md-7">
               <h1>HISTORICAL TIMELINE</h1>
@@ -203,7 +203,7 @@ export const History = () => {
               </div>
             </div>
           </center>
-        </div>
+        </div> */}
       </div>
     </>
   );
