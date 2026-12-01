@@ -44,7 +44,6 @@ const TwitterHandle = () => {
           transform: inViewParagraph ? "translateY(0)" : "translateY(100px)",
           opacity: inViewParagraph ? 1 : 0,
           transition: "transform 1s ease, opacity 1s ease",
-          height:"500px",
           
         }}
       >

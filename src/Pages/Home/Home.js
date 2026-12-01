@@ -522,26 +522,16 @@ export const Home = () => {
 
       <div
         style={{ background: "#d4d6e3" }}
-        className="social-media-div mobile-pad d-md-flex"
+        className="social-media-div mobile-pad"
       >
-       <div className="col-md-4"> 
         <SectionHeading
           text1="OUR SOCIAL"
-       
-          color1="#54020a"
-          
-        />
-
-         <SectionHeading
-         
           text2="media pages"
-         
+          color1="#54020a"
           color2="#2d79c5"
         />
-        </div>
-       
-        <div className="col-md-7 offset-md d-md-flex">
-          <div className="col-md-4">
+        <div className="social-media-grid">
+          <div className="social-media-column">
             <small>
               <span>
                 <GoDotFill />
@@ -550,7 +540,7 @@ export const Home = () => {
             </small>
             <FBSocials />
           </div>
-          <div className="col-md-4">
+          <div className="social-media-column">
             {" "}
             <small>
               <span>
@@ -560,7 +550,7 @@ export const Home = () => {
             </small>
             <TwitterHandle />
           </div>{" "}
-          <div className="col-md-4">
+          <div className="social-media-column">
             <small>
               <span>
                 <GoDotFill />

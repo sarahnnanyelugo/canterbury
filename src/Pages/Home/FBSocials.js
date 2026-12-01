@@ -2,7 +2,17 @@ import { useEffect, useRef, useState } from "react";
 
 const FBSocials = () => {
   const [inViewHeading, setInViewHeading] = useState(false); // Track if the heading is in view
+  const [containerWidth, setContainerWidth] = useState(0);
+  const feedScale = Math.max(1, containerWidth / 500);
   const headingRef = useRef(null); // Reference for the heading
+
+  useEffect(() => {
+    const observer = new ResizeObserver(([entry]) => {
+      setContainerWidth(entry.contentRect.width);
+    });
+    observer.observe(headingRef.current);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!window.FB) {
@@ -37,12 +47,14 @@ const FBSocials = () => {
   }, []);
 
   return (
-    <div ref={headingRef}>
+    <div ref={headingRef} style={{ height: 600, overflow: "hidden" }}>
       {" "}
       <div
         className=""
         style={{
-          width: "100%",
+          width: containerWidth > 500 ? 500 : "100%",
+          scale: String(feedScale),
+          transformOrigin: "top left",
           transform: inViewHeading ? "translateX(0)" : "translateX(-100px)",
           opacity: inViewHeading ? 1 : 0,
           transition: "transform 2s ease, opacity 2s ease",
@@ -52,7 +64,8 @@ const FBSocials = () => {
           className="fb-page"
           data-href="https://www.facebook.com/canterburyint"
           data-tabs="timeline"
-          data-height=""
+          data-width="500"
+          data-height="600"
           data-small-header="false"
           data-adapt-container-width="true"
           data-hide-cover="false"

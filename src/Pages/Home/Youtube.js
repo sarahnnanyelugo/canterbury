@@ -63,16 +63,18 @@ const YouTube = () => {
       >
         {featuredPost && (
           <div >
+            <div className="youtube-player">
             <iframe
-              // width="100%"
+              width="100%"
               
-              height="450"
+              height="600"
               src={getYouTubeEmbedUrl(featuredPost.url)}
               title={`Featured YouTube video ${featuredPost.id}`}
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
             ></iframe>
+            </div>
             <p>{featuredPost.caption}</p>
             <p style={{ fontSize: "12px" }} className="description">
               {featuredPost.description}

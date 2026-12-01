@@ -362,8 +362,8 @@ export const MobileHome = () => {
             color2="#2d79c5"
           />
           <br />
-          <div className="col-md-10 offset-md-1 d-md-flex">
-            <div className="col-md-4">
+          <div className="social-media-grid">
+            <div className="social-media-column">
               <small>
                 <span>
                   <GoDotFill />
@@ -372,7 +372,7 @@ export const MobileHome = () => {
               </small>
               <FBSocials />
             </div>
-            <div className="col-md-4">
+            <div className="social-media-column">
               {" "}
               <small>
                 <span>
@@ -382,7 +382,7 @@ export const MobileHome = () => {
               </small>
               <TwitterHandle />
             </div>{" "}
-            <div className="col-md-4">
+            <div className="social-media-column">
               <small>
                 <span>
                   <GoDotFill />
