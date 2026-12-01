@@ -53,6 +53,16 @@ export const Footer = () => {
                 <Link to={"/apply"}>How to Apply</Link>
               </li>
               <li className="list-inline-item">
+                <a
+                  href="https://canterbury.educare.school/admission-form"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Application Form
+                  <span className="visually-hidden"> (opens in a new tab)</span>
+                </a>
+              </li>
+              <li className="list-inline-item">
                 <Link to={"/calendar"}>CALENDAR</Link>
               </li>
               <li className="list-inline-item">

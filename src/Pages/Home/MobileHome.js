@@ -1,3 +1,4 @@
+import AdmissionOngoing from "./AdmissionOngoing";
 import React, { useEffect, useRef, useState } from "react";
 import MainVid from "../../assets/images/main-vid.mp4";
 import { SectionHeading } from "../../components/SectionHeading/SectionHeading";
@@ -393,6 +394,7 @@ export const MobileHome = () => {
             </div>
           </div>
         </div>
+        <AdmissionOngoing />
         <Journey />
         <div className="awards-div">
           {" "}

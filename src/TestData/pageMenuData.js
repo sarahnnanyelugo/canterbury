@@ -1,4 +1,5 @@
 export const about = [
+  { label: "Welcome", link: "/welcome" },
   { label: "Our Story", link: "/our-story" },
   { label: "Mission and Values", link: "/mission" },
   { label: "History", link: "/history" },
@@ -7,7 +8,6 @@ export const about = [
   { label: "Contact Us", link: "/contact-us" },
 ];
 export const admission = [
-  { label: "welcome", link: "/welcome" },
   {
     label: "How to Apply",
     link: "/apply",

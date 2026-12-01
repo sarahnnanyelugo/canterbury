@@ -18,6 +18,7 @@ const menuItems = [
     label: "About",
     link: "/",
     submenu: [
+      { label: "Welcome", link: "/welcome" },
       { label: "Our Story", link: "our-story" },
       { label: "Mission & Values", link: "mission" },
 
@@ -32,7 +33,6 @@ const menuItems = [
     label: "Admission",
     link: "/admission",
     submenu: [
-      { label: "Welcome", link: "/welcome" },
       { label: "How to Apply", link: "/apply" },
     
       // { label: "Important Dates", link: "/important-dates" },

@@ -4,7 +4,7 @@ import Hero from "../../../assets/images/eyfs3.png";
 import Admin from "../../../assets/images/admin2.png";
 
 import PageMenu from "../../../components/PageMenu/PageMenu";
-import { admission } from "../../../TestData/pageMenuData";
+import { about } from "../../../TestData/pageMenuData";
 import { PageLogo } from "../../../components/PageLogo/PageLogo";
 import { ImQuotesLeft } from "react-icons/im";
 import { Link } from "react-router-dom";
@@ -25,7 +25,7 @@ export const Welcome = () => {
             <h1>WELCOME</h1>
           </center>
         </div>
-        <PageMenu menuItems={admission} />
+        <PageMenu menuItems={about} />
         <PageLogo />
         <center>
           <div className="col-md-6">

@@ -1,3 +1,4 @@
+import AdmissionOngoing from "./AdmissionOngoing";
 import React, { useEffect, useState, useRef } from "react";
 import MainVid from "../../assets/images/main-vid.mp4";
 import Img1 from "../../assets/images/new-primary.jpg";
@@ -562,6 +563,7 @@ export const Home = () => {
         </div>
       </div>
 
+      <AdmissionOngoing />
       <Journey />
       <div className="awards-div home-awards">
         {" "}

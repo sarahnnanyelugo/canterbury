@@ -1,73 +1,82 @@
-import React, { useState } from "react";
+import React from "react";
 import Hero from "../../../assets/images/assembly2.png";
 import { PageLogo } from "../../../components/PageLogo/PageLogo";
 import PageMenu from "../../../components/PageMenu/PageMenu";
 import { admission } from "../../../TestData/pageMenuData";
 import "./apply.scss";
-import { Link } from "react-router-dom";
-export const Apply = () => {
-  const [activeIndex, setActiveIndex2] = useState(1);
-  const handleClick2 = (index) => setActiveIndex2(index);
-  const checkActive = (index, className) =>
-    activeIndex === index ? className : "";
-  const checkActive2 = (index, className) =>
-    activeIndex === index ? className : "";
-  return (
-    <>
-      <div className="apply-div">
-        {" "}
-        <div className="contact-banner">
-          {" "}
-          <img alt="" src={Hero} width="100%" />
-          <center>
-            <h1>Applying to Canterbury</h1>
-          </center>
-        </div>
-        <PageMenu menuItems={admission} />
-        <PageLogo />
-        <div className="col-md-8 offset-md-2 apply-call mobile-pad">
-          <h1>Let's do this!</h1>
-          <p>
-            Choosing Canterbury International means choosing a life-changing
-            educational experience - and we couldn't be more excited that you're
-            ready to jump in and join us!{" "}
-          </p>
-          <h3>The Admissions Process</h3>
-     
-                 <h4>Our admission process and requirements can be accessed through our official portal below;</h4>
-                 <Link to={"https://canterbury.educare.school/admission-form"} target="_blank" className="portal">https://canterbury.educare.school/admission-form</Link>
 
-        </div>
+const applicationUrl = "https://canterbury.educare.school/admission-form";
 
-      
-        <center>
-          <div className="sign-off col-md-7">
-            <center>
-              <p>
-                If you have any additional questions along the way, please call
-                the admission office at <br />
-                +234 818 868 9843 or email us at
-                <a href="mailto:  admission@canterburyint.org">
-                  {" "}
-                  admission@canterburyint.org
-                </a>
-              </p>
-            </center>
-          </div>
-        </center>
-        <hr />
-        <div className="sunset">
-          <center>
-            <div className="col-md-5">
-              <h1>
-                Begin <span style={{ color: "#de7c0d" }}>Your Journey</span>
-              </h1>
-              <p style={{ color: "#fff" }}>WE CAN'T WAIT TO HAVE YOU.</p>
-            <Link to={"https://canterbury.educare.school/admission-form"} target="_blank" className="portal-btn">Apply Today</Link>
-            </div>
-          </center>
+const ApplicationButton = ({ children = "Start your application" }) => (
+  <a className="apply-button" href={applicationUrl} target="_blank" rel="noopener noreferrer">
+    {children}
+    <span className="apply-button-arrow" aria-hidden="true">↗</span>
+    <span className="visually-hidden"> (opens in a new tab)</span>
+  </a>
+);
+
+export const Apply = () => (
+  <div className="apply-div">
+    <header className="apply-hero">
+      <img src={Hero} alt="Canterbury students gathered for assembly" />
+      <div className="apply-hero-content">
+        <span className="apply-eyebrow">Admissions at Canterbury</span>
+        <h1>A new chapter.<br /><em>A world of possibility.</em></h1>
+        <p>Begin your child’s journey at Canterbury International School.</p>
+        <ApplicationButton>Apply today</ApplicationButton>
+      </div>
+    </header>
+
+    <PageMenu menuItems={admission} />
+    <PageLogo />
+
+    <section className="apply-content" aria-labelledby="apply-welcome-title">
+      <div className="apply-intro">
+        <span className="apply-eyebrow">Your journey starts here</span>
+        <h2 id="apply-welcome-title">Let’s take the<br /><em>next step together.</em></h2>
+        <p>
+          Choosing Canterbury International means choosing a life-changing
+          educational experience. We’re excited that you’re ready to join our
+          school community.
+        </p>
+        <p>
+          Our official admissions portal brings together the admission process,
+          requirements and application form in one place.
+        </p>
+      </div>
+
+      <div className="apply-panel-shell">
+        <div className="apply-panel">
+          <span className="apply-eyebrow">Admission ongoing</span>
+          <h2>Ready to apply?</h2>
+          <p>Visit our admissions portal to review the requirements and complete your application.</p>
+          <ul className="apply-portal-details">
+            <li><span aria-hidden="true">01</span> Review the admissions process</li>
+            <li><span aria-hidden="true">02</span> Check the application requirements</li>
+            <li><span aria-hidden="true">03</span> Complete the online application form</li>
+          </ul>
+          <ApplicationButton>Open application form</ApplicationButton>
+          <small className="apply-portal-note">Opens our secure admissions portal in a new tab.</small>
         </div>
       </div>
-    </>
-  );
-};
+    </section>
+
+    <section className="apply-support" aria-labelledby="apply-support-title">
+      <div>
+        <span className="apply-eyebrow">We’re here to help</span>
+        <h2 id="apply-support-title">A question before you begin?</h2>
+        <p>Speak with our admissions office for help with your application.</p>
+      </div>
+      <div className="apply-support-links">
+        <div className="apply-support-phones">
+          <span>Call admissions</span>
+          <div className="apply-support-phone-row">
+            <a href="tel:+2348024994906">08024994906</a>
+            <a href="tel:+2349075896861">09075896861</a>
+          </div>
+        </div>
+        <a href="mailto:admissions@canterburyschoollagos.com"><span>Email admissions</span>admissions@canterburyschoollagos.com</a>
+      </div>
+    </section>
+  </div>
+);

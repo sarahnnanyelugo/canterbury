@@ -41,12 +41,15 @@
     transition: transform 0.3s ease-in-out;
   }
 
-  a:hover::before {
+  a:hover::before,
+  a.is-active::before {
     transform-origin: left;
     transform: scaleX(1);
   }
 
   .menu-item {
+    position: relative;
+    display: block;
     padding: 12px 20px; /* Adjust padding for inline layout */
 
     transition: background 0.3s ease-in-out;
@@ -135,4 +138,17 @@ li{
                             color: #fff;
                           }         }
             
+}
+.mobile-menu .menu-link.is-active {
+  display: block;
+  margin-top: 0;
+  padding: 4px 12px;
+  border-bottom: 4px solid $app-color-secondary;
+  border-radius: 4px;
+}
+
+.page-menu .menu-link:focus-visible,
+.mobile-menu .menu-link:focus-visible {
+  outline: 3px solid $app-color-secondary;
+  outline-offset: 3px;
 }

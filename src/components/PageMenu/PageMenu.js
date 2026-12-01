@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import "./page-menu.scss"; // Import the CSS file for styling
 import { MdHome } from "react-icons/md";
 import { Desktop, TabletAndBelow } from "../../Utils/mediaQueries";
@@ -21,11 +21,14 @@ const PageMenu = ({ menuItems }) => {
               </Link>
             </div>
             {menuItems.map((item, index) => (
-              <div key={index} className="menu-item">
-                <Link to={item.link} className="menu-link">
-                  {item.label}
-                </Link>
-              </div>
+              <NavLink
+                key={item.link}
+                to={item.link}
+                end
+                className={({ isActive }) => `menu-item menu-link${isActive ? " is-active" : ""}`}
+              >
+                {item.label}
+              </NavLink>
             ))}
           </nav>
         </div>
@@ -53,9 +56,13 @@ const PageMenu = ({ menuItems }) => {
 
                   {menuItems.map((item, index) => (
                     <li key={index} className="menu-item">
-                      <Link to={item.link} className="menu-link">
+                      <NavLink
+                        to={item.link}
+                        end
+                        className={({ isActive }) => `menu-link${isActive ? " is-active" : ""}`}
+                      >
                         {item.label}
-                      </Link>
+                      </NavLink>
                     </li>
                   ))}
                 </ul>
